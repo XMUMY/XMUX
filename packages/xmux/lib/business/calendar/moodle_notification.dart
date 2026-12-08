@@ -1,10 +1,10 @@
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart' hide Notification;
 import 'package:flutter_adaptive_scaffold/flutter_adaptive_scaffold.dart';
 import 'package:flutter_linkify/flutter_linkify.dart';
 import 'package:flutter_widget_from_html_core/flutter_widget_from_html_core.dart';
 import 'package:html/parser.dart';
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';
+import 'package:material_ui/material_ui.dart' hide Notification;
 import 'package:moodle/moodle.dart';
 import 'package:url_launcher/url_launcher_string.dart';
 
@@ -24,9 +24,9 @@ class _MoodleNotificationPageState extends State<MoodleNotificationPage> {
   late final _pagingController = PagingController<int, Notification>(
     getNextPageKey: (state) {
       final pages = state.pages;
-      if (pages == null || pages.isEmpty) return 0;
+      if (pages.isEmpty) return 0;
       if (pages.last.isEmpty) return null;
-      return state.keys!.last + pages.last.length;
+      return state.keys.last + pages.last.length;
     },
     fetchPage: (pageKey) async {
       return await moodle.getPopupNotifications(offset: pageKey);

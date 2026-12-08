@@ -2,8 +2,8 @@ import 'dart:math';
 
 import 'package:easy_localization/easy_localization.dart';
 import 'package:emgs/emgs.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_redux/flutter_redux.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../foundation/localization/locale_keys.dart';
 import '../../foundation/platform/breakpoint.dart';

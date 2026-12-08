@@ -6,10 +6,10 @@ part of 'model.dart';
 // StoreGenerator
 // **************************************************************************
 
-// ignore_for_file: non_constant_identifier_names, unnecessary_brace_in_string_interps, unnecessary_lambdas, prefer_expression_function_bodies, lines_longer_than_80_chars, avoid_as, avoid_annotating_with_dynamic
+// ignore_for_file: non_constant_identifier_names, unnecessary_brace_in_string_interps, unnecessary_lambdas, prefer_expression_function_bodies, lines_longer_than_80_chars, avoid_as, avoid_annotating_with_dynamic, no_leading_underscores_for_local_identifiers
 
 mixin _$RequestForm on _RequestForm, Store {
-  final _$usageAtom = Atom(name: '_RequestForm.usage');
+  late final _$usageAtom = Atom(name: '_RequestForm.usage', context: context);
 
   @override
   String? get usage {
@@ -24,7 +24,10 @@ mixin _$RequestForm on _RequestForm, Store {
     });
   }
 
-  final _$categoryAtom = Atom(name: '_RequestForm.category');
+  late final _$categoryAtom = Atom(
+    name: '_RequestForm.category',
+    context: context,
+  );
 
   @override
   String? get category {
@@ -39,7 +42,7 @@ mixin _$RequestForm on _RequestForm, Store {
     });
   }
 
-  final _$blockAtom = Atom(name: '_RequestForm.block');
+  late final _$blockAtom = Atom(name: '_RequestForm.block', context: context);
 
   @override
   String? get block {
@@ -54,7 +57,7 @@ mixin _$RequestForm on _RequestForm, Store {
     });
   }
 
-  final _$wingAtom = Atom(name: '_RequestForm.wing');
+  late final _$wingAtom = Atom(name: '_RequestForm.wing', context: context);
 
   @override
   String? get wing {
@@ -69,7 +72,7 @@ mixin _$RequestForm on _RequestForm, Store {
     });
   }
 
-  final _$roomAtom = Atom(name: '_RequestForm.room');
+  late final _$roomAtom = Atom(name: '_RequestForm.room', context: context);
 
   @override
   String? get room {
@@ -84,7 +87,10 @@ mixin _$RequestForm on _RequestForm, Store {
     });
   }
 
-  final _$recurringProblemAtom = Atom(name: '_RequestForm.recurringProblem');
+  late final _$recurringProblemAtom = Atom(
+    name: '_RequestForm.recurringProblem',
+    context: context,
+  );
 
   @override
   bool get recurringProblem {
@@ -99,7 +105,10 @@ mixin _$RequestForm on _RequestForm, Store {
     });
   }
 
-  final _$descriptionAtom = Atom(name: '_RequestForm.description');
+  late final _$descriptionAtom = Atom(
+    name: '_RequestForm.description',
+    context: context,
+  );
 
   @override
   String? get description {
@@ -114,7 +123,7 @@ mixin _$RequestForm on _RequestForm, Store {
     });
   }
 
-  final _$fileAtom = Atom(name: '_RequestForm.file');
+  late final _$fileAtom = Atom(name: '_RequestForm.file', context: context);
 
   @override
   File? get file {
@@ -129,7 +138,10 @@ mixin _$RequestForm on _RequestForm, Store {
     });
   }
 
-  final _$phoneNumberAtom = Atom(name: '_RequestForm.phoneNumber');
+  late final _$phoneNumberAtom = Atom(
+    name: '_RequestForm.phoneNumber',
+    context: context,
+  );
 
   @override
   String? get phoneNumber {

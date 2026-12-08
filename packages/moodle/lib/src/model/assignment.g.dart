@@ -8,7 +8,7 @@ part of 'assignment.dart';
 
 AssignmentCourse _$AssignmentCourseFromJson(Map<String, dynamic> json) =>
     AssignmentCourse(
-      json['id'] as int,
+      (json['id'] as num).toInt(),
       json['fullname'] as String,
       json['shortname'] as String,
       (json['assignments'] as List<dynamic>)
@@ -25,10 +25,10 @@ Map<String, dynamic> _$AssignmentCourseToJson(AssignmentCourse instance) =>
     };
 
 Assignment _$AssignmentFromJson(Map<String, dynamic> json) => Assignment(
-  json['id'] as int,
+  (json['id'] as num).toInt(),
   json['name'] as String,
-  timestampToDateTime(json['duedate'] as int),
-  timestampToDateTime(json['allowsubmissionsfromdate'] as int),
+  timestampToDateTime((json['duedate'] as num).toInt()),
+  timestampToDateTime((json['allowsubmissionsfromdate'] as num).toInt()),
   json['intro'] as String,
   (json['introattachments'] as List<dynamic>)
       .map((e) => IntroAttachment.fromJson(e as Map<String, dynamic>))

@@ -1,7 +1,10 @@
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+// flutter_adaptive_scaffold takes the Flutter SDK's NavigationDestination.
+// ignore: deprecated_member_use
+import 'package:flutter/material.dart' show NavigationDestination;
 import 'package:flutter_adaptive_scaffold/flutter_adaptive_scaffold.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart' hide NavigationDestination;
 
 import '../foundation/localization/locale_keys.dart';
 

@@ -1,6 +1,6 @@
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:xmus_client/api/forum.pb.dart';
 
 import '../../component/floating_card.dart';
@@ -27,9 +27,9 @@ class _ForumsTabState extends State<ForumsTab>
   late final _pagingController = PagingController<int, ForumDetail>(
     getNextPageKey: (state) {
       final pages = state.pages;
-      if (pages == null || pages.isEmpty) return 0;
+      if (pages.isEmpty) return 0;
       if (pages.last.length < 10) return null;
-      return state.keys!.last + pages.last.length;
+      return state.keys.last + pages.last.length;
     },
     fetchPage: (pageKey) async {
       final resp = await rpc.forumClient.getForums(GetForumsReq(count: 10));

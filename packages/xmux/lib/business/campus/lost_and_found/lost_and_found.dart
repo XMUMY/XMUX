@@ -1,6 +1,6 @@
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:protobuf/well_known_types/google/protobuf/timestamp.pb.dart';
 import 'package:xmus_client/api/lost_found/v4/lost_found.pb.dart';
 
@@ -25,7 +25,7 @@ class _LostAndFoundPageState extends State<LostAndFoundPage> {
       PagingController<Timestamp, LostAndFoundBrief>(
         getNextPageKey: (state) {
           final pages = state.pages;
-          if (pages == null || pages.isEmpty) return Timestamp();
+          if (pages.isEmpty) return Timestamp();
           if (pages.last.isEmpty) return null;
           return pages.last.last.time;
         },

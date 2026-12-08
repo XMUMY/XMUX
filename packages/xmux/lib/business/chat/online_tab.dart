@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:badges/badges.dart';
-import 'package:flutter/material.dart' hide Badge;
+import 'package:material_ui/material_ui.dart' hide Badge;
 
 import '../../component/gravatar.dart';
 import '../../component/tab.dart';

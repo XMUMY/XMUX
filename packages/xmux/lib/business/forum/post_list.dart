@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:xmus_client/api/forum_common.pb.dart';
 import 'package:xmus_client/api/forum_post.pb.dart';
 
@@ -23,9 +23,9 @@ class _PostListState extends State<PostList> {
   late final _pagingController = PagingController<int, Post>(
     getNextPageKey: (state) {
       final pages = state.pages;
-      if (pages == null || pages.isEmpty) return 0;
+      if (pages.isEmpty) return 0;
       if (pages.last.length < 10) return null;
-      return state.keys!.last + pages.last.length;
+      return state.keys.last + pages.last.length;
     },
     fetchPage: (pageKey) async {
       final resp = await rpc.forumClient.getPostsByParent(

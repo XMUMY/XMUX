@@ -8,10 +8,10 @@ part of 'upcoming_event.dart';
 
 UpcomingEvent _$UpcomingEventFromJson(Map<String, dynamic> json) =>
     UpcomingEvent(
-      json['id'] as int,
+      (json['id'] as num).toInt(),
       json['name'] as String,
       json['description'] as String,
-      timestampToDateTime(json['timestart'] as int),
+      timestampToDateTime((json['timestart'] as num).toInt()),
     );
 
 Map<String, dynamic> _$UpcomingEventToJson(UpcomingEvent instance) =>

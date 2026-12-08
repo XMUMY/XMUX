@@ -1,8 +1,8 @@
 import 'package:device_calendar/device_calendar.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_adaptive_scaffold/flutter_adaptive_scaffold.dart';
 import 'package:flutter_redux/flutter_redux.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:xmus_client/api/aaos/v4/aaos.pb.dart';
 
 import '../../component/empty_error.dart';

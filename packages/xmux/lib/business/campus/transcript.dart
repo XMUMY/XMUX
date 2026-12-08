@@ -2,8 +2,8 @@ import 'dart:math';
 
 import 'package:easy_localization/easy_localization.dart';
 import 'package:fl_chart/fl_chart.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_redux/flutter_redux.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:waterfall_flow/waterfall_flow.dart';
 import 'package:xmus_client/api/aaos/v4/aaos.pb.dart';
 

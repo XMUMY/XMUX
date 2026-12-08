@@ -1,6 +1,6 @@
 import 'package:emgs/model.dart';
-import 'package:flutter/material.dart';
 import 'package:json_annotation/json_annotation.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:moodle/moodle.dart';
 import 'package:xmus_client/api/aaos/v4/aaos.pb.dart';
 import 'package:xmus_client/api/user/v4/user.pb.dart';

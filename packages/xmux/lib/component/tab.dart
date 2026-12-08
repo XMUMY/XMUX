@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// An entry abstraction for tabs in [TabBarView].
 abstract class TabEntry extends Widget {

@@ -3,13 +3,13 @@ description: Dart client of XMUS services.
 publish_to: none
 
 environment:
-  sdk: ">=3.11.0 <4.0.0"
+  sdk: ^3.14.2
 
 resolution: workspace
 
 dependencies:
-  grpc: ^5.0.0
-  protobuf: ^6.0.0
+  grpc: ^5.2.1
+  protobuf: ^6.1.0
 
 dev_dependencies:
-  lints: ^6.0.0
+  lints: ^6.1.0

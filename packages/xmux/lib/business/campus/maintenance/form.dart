@@ -1,12 +1,12 @@
 import 'dart:io';
 
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_mobx/flutter_mobx.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:maintenance/maintenance.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../foundation/localization/locale_keys.dart';
 import '../../../foundation/platform/breakpoint.dart';

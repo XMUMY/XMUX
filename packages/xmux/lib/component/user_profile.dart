@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:xmus_client/api/user/v4/user.pb.dart';
 
 import '../global.dart';

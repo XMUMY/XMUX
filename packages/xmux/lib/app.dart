@@ -1,6 +1,6 @@
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_redux/flutter_redux.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'business/redux/state/state.dart';
 import 'business/redux/store.dart';
@@ -26,7 +26,16 @@ class App extends StatelessWidget {
             theme: ThemeData(colorSchemeSeed: Colors.cyan),
             darkTheme: ThemeData(brightness: Brightness.dark),
             themeMode: ThemeMode.system,
-            localizationsDelegates: context.localizationDelegates,
+            locale: context.locale,
+            localizationsDelegates: [
+              ...context.localizationDelegates,
+              ...GlobalMaterialLocalizations.delegates,
+            ],
+            builder: (context, child) {
+              // The adaptive scaffold and Markdown renderer still use SDK themes.
+              // ignore: deprecated_member_use
+              return MaterialUiCompatibilityBridge(child: child!);
+            },
             supportedLocales: context.supportedLocales,
             routerDelegate: router.routerDelegate,
             routeInformationParser: router.routeInformationParser,

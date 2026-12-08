@@ -1,7 +1,7 @@
 import 'package:aaos/ecr.dart';
 import 'package:aaos/model.dart';
 import 'package:easy_localization/easy_localization.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../component/empty_error.dart';
 import '../../component/floating_card.dart';

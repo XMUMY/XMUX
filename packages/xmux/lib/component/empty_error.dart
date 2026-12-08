@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Display an empty error at the center of viewport.
 /// Use [EmptyErrorList] if you want to use it with a [RefreshIndicator].

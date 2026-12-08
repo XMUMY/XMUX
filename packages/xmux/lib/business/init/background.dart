@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Create a background image for init / login app.
 class BackgroundImage extends StatelessWidget {
