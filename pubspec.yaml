@@ -2,8 +2,8 @@ name: xmux_client
 publish_to: none
 
 environment:
-  sdk: ^3.14.2
-  flutter: ^3.50.2
+  sdk: ^3.14.0
+  flutter: ^3.50.0
 
 workspace:
   - packages/aaos

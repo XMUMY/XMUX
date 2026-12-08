@@ -3,19 +3,19 @@ description: A client of Academic Affair Online System.
 publish_to: none
 
 environment:
-  sdk: ^3.14.2
+  sdk: ^3.14.0
 
 resolution: workspace
 
 dependencies:
-  cookie_jar: ^4.0.9
-  dio: ^5.11.1
-  dio_cookie_manager: ^3.5.0
-  html: ^0.15.7
-  json_annotation: ^4.12.0
+  cookie_jar: ^4.0.0
+  dio: ^5.0.0
+  dio_cookie_manager: ^3.0.0
+  html: ^0.15.0
+  json_annotation: ^4.0.0
 
 dev_dependencies:
-  build_runner: ^2.16.1
-  json_serializable: ^6.15.2
-  lints: ^6.1.0
-  test: ^1.32.0
+  build_runner: ^2.0.0
+  json_serializable: ^6.0.0
+  lints: ^6.0.0
+  test: ^1.0.0
